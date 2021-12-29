@@ -14,4 +14,5 @@ TRP TRADERS 18650 2200 mAh, 3.7 Volt Rechargeable Lithium Cell Li pac Micro Lith
 
 Entrox 18650 Li-ion 2200mAh Battery.
 
-**4.Caster wheel**
+**4.Caster wheel:**
+A caster (or castor) is an undriven wheel that is designed to be attached to the bottom of a larger object (the "vehicle") to enable that object to be moved. Casters are used in numerous applications, including shopping carts, office chairs, hospital beds, and material handling equipment.
