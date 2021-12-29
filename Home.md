@@ -30,3 +30,5 @@ The in-wheel motor is a type of EV (electric vehicle) drive system. Conventional
 
 ## WORKING:
 We will be given a list of shapes and we will write the Arduino codes for the given shapes. Accordingly so that our robot is able to draw a Rangoli of that shape taking care of where to and where not to drop the Rangoli powder. Also we will ensure that the robot does not smudge the Rangoli when it is moving.
+
+## TOOLS AND SOFTWARE USED
