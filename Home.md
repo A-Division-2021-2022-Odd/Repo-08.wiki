@@ -20,3 +20,4 @@ A caster (or castor) is an undriven wheel that is designed to be attached to the
 **5.Robot mount:**
 
 **6. 2DC motors:**
+A DC motor is any of a class of rotary electrical motors that converts direct current electrical Workings of a brushed electric motor with a two-pole rotor (armature) and permanent magnet.
