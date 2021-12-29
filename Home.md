@@ -26,3 +26,4 @@ A DC motor is any of a class of rotary electrical motors that converts direct cu
 A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback. Servomotors are used in applications such as robotics, CNC machinery or automated manufacturing.
 
 **8.Wheels:**
+The in-wheel motor is a type of EV (electric vehicle) drive system. Conventional EVs feature a design where the gasoline engine is substituted with an electric motor. The in-wheel motor EV, though, installs motors right around each of the driving wheels to directly power the wheels.
