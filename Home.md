@@ -33,4 +33,4 @@ We will be given a list of shapes and we will write the Arduino codes for the gi
 
 ## TOOLS AND SOFTWARE USED:
 1.Arduino IDE
-2.Soldering kit
+1.Soldering kit
