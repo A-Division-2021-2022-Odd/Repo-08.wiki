@@ -25,11 +25,16 @@ A caster (or castor) is an undriven wheel that is designed to be attached to the
 **6. 2DC motors:**
 A DC motor is any of a class of rotary electrical motors that converts direct current electrical Workings of a brushed electric motor with a two-pole rotor (armature) and permanent magnet.
 
+![](https://5.imimg.com/data5/LY/HR/MY-16408864/dc-motor-500x500.jpg)
+
 **7. I servo motor:**
 A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback. Servomotors are used in applications such as robotics, CNC machinery or automated manufacturing.
 
+![](https://www.electricaltechnology.org/wp-content/uploads/2019/05/Construction-of-Servo-Motor.jpg)
+
 **8.Wheels:**
 The in-wheel motor is a type of EV (electric vehicle) drive system. Conventional EVs feature a design where the gasoline engine is substituted with an electric motor. The in-wheel motor EV, though, installs motors right around each of the driving wheels to directly power the wheels.
+![](https://d2ki9f8hbbggyv.cloudfront.net/en-us/13510-home_default/momo-heritage-6.jpg)
 
 ## WORKING:
 We will be given a list of shapes and we will write the Arduino codes for the given shapes. Accordingly so that our robot is able to draw a Rangoli of that shape taking care of where to and where not to drop the Rangoli powder. Also we will ensure that the robot does not smudge the Rangoli when it is moving.
