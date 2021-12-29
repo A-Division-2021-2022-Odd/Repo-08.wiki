@@ -4,18 +4,21 @@ Rangoli is a Hindu folk art, generally created on a floor on special festive occ
 ## LIST OF COMPONENTS:
 **1:Arduino UNO:**
 The Arduino UNO is an open source microcontroller board based on the ATmega328. It has 20 digital input/output pins (of which 6 can be used as PWM outputs and 6 can be used as analog inputs), a 16 MHz resonator, a USB connection, a power jack, an in-circuit system programming (ICSP) header, and a reset button.
-
+![](https://m.media-amazon.com/images/I/71z22cRPeeL._AC_SL1000_.jpg)
 
 **2.H Bridge L298:**
 The L298 is an integrated monolithic circuit in a 15- lead Multiwatt and PowerSO20 packages. It is a high voltage, high current dual full-bridge driver de- signed to accept standard TTL logic levels and drive inductive loads such as relays, solenoids, DC and stepping motors.
+![](https://5.imimg.com/data5/FS/KH/AG/SELLER-3464088/l298-motor-driver-board-500x500.jpg)
 
 **3.220mAh battery:**
 TRP TRADERS 18650 2200 mAh, 3.7 Volt Rechargeable Lithium Cell Li pac Micro Lithium Cell CR2032 Coin 3v Computer Motherboard CMOS C...
-
 Entrox 18650 Li-ion 2200mAh Battery.
+![](https://image.made-in-china.com/2f0j00tHwRcDGKnskS/Small-Lipo-Battery-3-7V-220mAh-Rechargeable-Dtp601336-Lithium-Polymer-Battery.jpg)
 
 **4.Caster wheel:**
 A caster (or castor) is an undriven wheel that is designed to be attached to the bottom of a larger object (the "vehicle") to enable that object to be moved. Casters are used in numerous applications, including shopping carts, office chairs, hospital beds, and material handling equipment.
+
+![](https://5.imimg.com/data5/OF/UI/MY-3179334/caster-wheel-500x500.jpg)
 
 **5.Robot mount:**
 
