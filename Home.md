@@ -8,3 +8,5 @@ The Arduino UNO is an open source microcontroller board based on the ATmega328. 
 
 **2.H Bridge L298:**
 The L298 is an integrated monolithic circuit in a 15- lead Multiwatt and PowerSO20 packages. It is a high voltage, high current dual full-bridge driver de- signed to accept standard TTL logic levels and drive inductive loads such as relays, solenoids, DC and stepping motors.
+
+**3.220mAh battery:**
