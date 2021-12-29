@@ -4,5 +4,7 @@ Rangoli is a Hindu folk art, generally created on a floor on special festive occ
 ## LIST OF COMPONENTS:
 **1:Arduino UNO:**
 The Arduino UNO is an open source microcontroller board based on the ATmega328. It has 20 digital input/output pins (of which 6 can be used as PWM outputs and 6 can be used as analog inputs), a 16 MHz resonator, a USB connection, a power jack, an in-circuit system programming (ICSP) header, and a reset button.
+
+
 **2.H Bridge L298:**
 The L298 is an integrated monolithic circuit in a 15- lead Multiwatt and PowerSO20 packages. It is a high voltage, high current dual full-bridge driver de- signed to accept standard TTL logic levels and drive inductive loads such as relays, solenoids, DC and stepping motors.
