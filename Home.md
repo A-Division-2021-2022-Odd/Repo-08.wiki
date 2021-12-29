@@ -29,3 +29,4 @@ A servomotor is a rotary actuator or linear actuator that allows for precise con
 The in-wheel motor is a type of EV (electric vehicle) drive system. Conventional EVs feature a design where the gasoline engine is substituted with an electric motor. The in-wheel motor EV, though, installs motors right around each of the driving wheels to directly power the wheels.
 
 ## WORKING:
+We will be given a list of shapes and we will write the Arduino codes for the given shapes. Accordingly so that our robot is able to draw a Rangoli of that shape taking care of where to and where not to drop the Rangoli powder. Also we will ensure that the robot does not smudge the Rangoli when it is moving.
