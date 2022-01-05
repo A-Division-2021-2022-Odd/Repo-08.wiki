@@ -1,6 +1,3 @@
-# 1. Team Information
-
-
 |S.NO|TEAM MEMBERS|USN|ROLL NO|MOBILE NO|
 |----|------------|---|-------|---------|
 |1|Shantveerayya R K|01fe21bme017 |142|6360128008|
