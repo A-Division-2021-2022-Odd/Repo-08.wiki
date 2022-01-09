@@ -7,17 +7,17 @@ Design should be user friendly and colour of 3 sets, red , white and blue. It sh
 # NEED STATEMENT FOR RANGOLI BOT:
 |SL.no| Questions| Answers| Object, constrain, functions|
 |-----|--------|-------|------------------------|
-| 1 | How much quantity of rangoli should be stored in bot? | 100 ml of capacity for each variety | 
-| 2 | What should be the size of the bot? | 1.5 ft * 1.5ft |
-| 3 | What should be the budget of the bot? | Rs 3000 |
-| 4 | How much quantity of rangoli should be stored in bot? | Design must be drawn within 1ft * 1ft |
-| 5 | Within what time should we prepare bot? | 3 months |
-| 6 | Contiuously for how long the bot should work ? | 1 hour continously |
-| 7 | What are the colours required? | any colour |
-| 8 | should it be userfriendly? | Yes |
-| 9 | should it be static or movable ? | Portable |
-| 10 | Weather the bot should be automatic or semi automatic | It should be semi automatic |
-| 11 | Should it design custom designs or a fixed set of design? | Choice of two designs must be given |
-| 12 | What should be the weight of the bot ? | Lightweight |
-| 13 | Should the machine be able to indicate the process completion. | yes I want it to make some kind of noise after process completion. |
-| 14 | what is the working of the bot? | Should design Rangoli |
+| 1 | How much quantity of rangoli should be stored in bot? | 100 ml of capacity for each variety | Constraint |
+| 2 | What should be the size of the bot? | 1.5 ft * 1.5ft | Constraint |
+| 3 | What should be the budget of the bot? | Rs 3000 | Constraint |
+| 4 | How much quantity of rangoli should be stored in bot? | Design must be drawn within 1ft * 1ft | Constraint |
+| 5 | Within what time should we prepare bot? | 3 months | Constraint |
+| 6 | Contiuously for how long the bot should work ? | 1 hour continously | Objective |
+| 7 | What are the colours required? | any colour | Function |
+| 8 | should it be userfriendly? | Yes | Objective |
+| 9 | should it be static or movable ? | Portable | Function |
+| 10 | Weather the bot should be automatic or semi automatic | It should be semi automatic | Objective |
+| 11 | Should it design custom designs or a fixed set of design? | Choice of two designs must be given | Constraint |
+| 12 | What should be the weight of the bot ? | Lightweight | Objective |
+| 13 | Should the machine be able to indicate the process completion. | yes I want it to make some kind of noise after process completion. | Function |
+| 14 | what is the working of the bot? | Should design Rangoli | Function  |
