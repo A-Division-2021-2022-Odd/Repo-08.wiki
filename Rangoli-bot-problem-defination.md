@@ -22,3 +22,12 @@ Design should be user friendly and colour of 3 sets, red , white and blue. It sh
 | 12 | What should be the weight of the bot ? | Lightweight | Objective |
 | 13 | Should the machine be able to indicate the process completion. | yes I want it to make some kind of noise after process completion. | Function |
 | 14 | what is the working of the bot? | Should design Rangoli | Function  |
+
+## 1.2 Basic survey and Requirements:
+| SL.no | Observations from surveys | Requirements |
+|-----|-----------------------|------------|
+| 1 | Weight of machine | It should be easy to carry and transportable |
+| 2 | No of operations | The machine should work fine for at least 10 to 12 attempts |
+| 3 | Cost | Machine should be built with minimum budget |
+| 4 | No of designs drawn at a time | The 1 selected design drawn at a time | 
+| 5 | Materials to be used | Rangoli and Colours |
