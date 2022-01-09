@@ -48,10 +48,10 @@ Design a automatic Rangoli bot machine, which is able to do accurate designs and
 1. Cost of machine should be with in Rs 3000.
 1. The machine should work for 1 HRS continuously.
 1. Maximum weight of machine should be 1.5 kg.
-1. Machine should be durable for atleast 2 rangli designs.
+1. Machine should be durable for atleast 2 Rangoli designs.
 
 ## Problem definition version 1.2:
-Design a automatic Rangoli bot machine, which is able to do designs accurate and the process should be proper, it should be portable and user friendly. Machine must not exceed the volume of 1.5 cubic feet, should be able to draw 1 selected design, budget to build should not exceed Rs. 5000 and it should work 3 hours continuously.
+Design a automatic Rangoli bot machine, which is able to do designs accurate and the process should be proper, it should be portable and user friendly. Machine must not exceed the volume of 1.5 cubic feet, should be able to draw 1 selected design, budget to build should not exceed Rs.3000 and it should work 1 hours continuously.
 
 ## 1.5 Establish Functions
 1. Design to perform rangoli figure
@@ -63,4 +63,4 @@ Design a automatic Rangoli bot machine, which is able to do designs accurate and
 1. Indicate the completion of the drawing
 
 ## Problem definition version 1.3
-Design a automatic Rangoli bot machine which is able to do accurate designs and the process should be proper, and it should be portable and user friendly. Machine must not exceed the volume of 1.5 cubic feet should be able to draw 2 designs at a time, budget to build should not exceed Rs. 5000 and it should work 3 hours continuously. Machine should work fine for at least 10 to 12 attempts. It should be given a list of shapes and we will write the Arduino codes for given shapes.
+Design a automatic Rangoli bot machine which is able to do accurate designs and the process should be proper, and it should be portable and user friendly. Machine must not exceed the volume of 1.5 cubic feet should be able to draw 2 designs at a time, budget to build should not exceed Rs. 3000 and it should work 1 hours continuously. Machine should work fine for at least 10 to 12 attempts. It should be given a list of shapes and we will write the Arduino codes for given shapes.
