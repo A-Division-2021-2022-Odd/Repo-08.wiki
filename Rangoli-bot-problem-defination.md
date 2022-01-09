@@ -31,3 +31,13 @@ Design should be user friendly and colour of 3 sets, red , white and blue. It sh
 | 3 | Cost | Machine should be built with minimum budget |
 | 4 | No of designs drawn at a time | The 1 selected design drawn at a time | 
 | 5 | Materials to be used | Rangoli and Colours |
+
+## 1.3 Identifying clients objectives:
+| SL.no | Objectives |
+|-----|----------|
+| 1 | Should be portable | 
+| 2 | Should be user friendly | 
+| 3 | Should be semi-automatic |
+| 4 | Should work accurately and perfectly | 
+| 5 | should be motile on selected surface |
+
