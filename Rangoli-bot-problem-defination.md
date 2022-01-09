@@ -41,3 +41,26 @@ Design should be user friendly and colour of 3 sets, red , white and blue. It sh
 | 4 | Should work accurately and perfectly | 
 | 5 | should be motile on selected surface |
 
+## Problem definition version 1.1:
+Design a automatic Rangoli bot machine, which is able to do accurate designs and the process should be proper, and it should be portable and user friendly with minimum cost.
+## 1.4 Identify constraints
+1. Machine dimensions should be 5 cubic ft .
+1. Cost of machine should be with in Rs 5000.
+1. The machine should work for 3 HRS continuously.
+1. Maximum weight of machine should be 1.5 kg.
+1. Machine should be durable for atleast 10 drawings
+
+## Problem definition version 1.2:
+Design a automatic Rangoli bot machine, which is able to do designs accurate and the process should be proper, it should be portable and user friendly. Machine must not exceed the volume of 1.5 cubic feet, should be able to draw 1 selected design, budget to build should not exceed Rs. 5000 and it should work 3 hours continuously.
+
+## 1.5 Establish Functions
+1. Design to perform rangoli figure
+1. Indicate the commencement of bot
+1. Rangoli should be stored in bottle tightly to ensure safety.
+1. Detect the amount of rangoli left in bottle.
+1. Detect the bottle.
+1. Hold bottle.
+1. Indicate the completion of the drawing
+
+## Problem definition version 1.3
+Design a automatic Rangoli bot machine which is able to do accurate designs and the process should be proper, and it should be portable and user friendly. Machine must not exceed the volume of 1.5 cubic feet should be able to draw 2 designs at a time, budget to build should not exceed Rs. 5000 and it should work 3 hours continuously. Machine should work fine for at least 10 to 12 attempts. It should be given a list of shapes and we will write the Arduino codes for given shapes.
