@@ -44,11 +44,11 @@ Design should be user friendly and colour of 3 sets, red , white and blue. It sh
 ## Problem definition version 1.1:
 Design a automatic Rangoli bot machine, which is able to do accurate designs and the process should be proper, and it should be portable and user friendly with minimum cost.
 ## 1.4 Identify constraints
-1. Machine dimensions should be 5 cubic ft .
-1. Cost of machine should be with in Rs 5000.
-1. The machine should work for 3 HRS continuously.
+1. Machine dimensions should be 1 cubic ft .
+1. Cost of machine should be with in Rs 3000.
+1. The machine should work for 1 HRS continuously.
 1. Maximum weight of machine should be 1.5 kg.
-1. Machine should be durable for atleast 10 drawings
+1. Machine should be durable for atleast 2 rangli designs.
 
 ## Problem definition version 1.2:
 Design a automatic Rangoli bot machine, which is able to do designs accurate and the process should be proper, it should be portable and user friendly. Machine must not exceed the volume of 1.5 cubic feet, should be able to draw 1 selected design, budget to build should not exceed Rs. 5000 and it should work 3 hours continuously.
