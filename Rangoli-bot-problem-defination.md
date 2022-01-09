@@ -5,6 +5,7 @@ Rangoli is very useful to put in festivals because to attract the home with with
 Design should be user friendly and colour of 3 sets, red , white and blue. It should be light weight and should work continuously for an hour. The storage capacity of Rangoli stored in bot should be 100ml and size of bot should be 1.5ft*1.5ft and budget should be within 3000Rs .Rangoli design must be drawn within 1ft*1ft , it should be portable, it should design Rangoli and it should indicate after completing the process.
 
 # NEED STATEMENT FOR RANGOLI BOT:
+## 1.1: Question and Answers
 |SL.no| Questions| Answers| Object, constrain, functions|
 |-----|--------|-------|------------------------|
 | 1 | How much quantity of rangoli should be stored in bot? | 100 ml of capacity for each variety | Constraint |
